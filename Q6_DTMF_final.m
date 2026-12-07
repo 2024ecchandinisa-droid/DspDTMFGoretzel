@@ -3,7 +3,7 @@
 clc; clear; close all;
 
 %% Settings
-files = {'F:\dsp\el\tone1.wav','F:\dsp\el\tone2.wav','F:\dsp\el\tone3.wav','F:\dsp\el\tone4.wav','F:\dsp\el\tone5.wav'};
+files = {'tone1.wav','tone2.wav','tone3.wav','tone4.wav','tone5.wav'};
 truth = {'1','2','3','4','5'};            % keys actually pressed
 rowF  = [697 770 852 941];
 colF  = [1209 1336 1477 1633];
