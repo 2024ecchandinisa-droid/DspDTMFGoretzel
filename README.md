@@ -10,11 +10,11 @@ The program detects DTMF keypad tones with the Goertzel algorithm in MATLAB and 
 - Screenshots (.png) : MATLAB output figures
 - 
 ## How to run
-Put `Q6_DTMF_final.m` and the WAV files in the same folder, open that folder in MATLAB and run `Q6_DTMF_final.m`.
+Put `Q6_DTMF_final.m` and the WAV files in the same folder, open that folder in MATLAB and run `raw_storage_emulated_0_Download_Q6_DTMF_final.m`.
 The Signal Processing Toolbox is needed for `resample`.
 
 ## What the program does
-1. Loads each recording and resamples it to 8 kHz.
+1. Loads each recording and resamples it to 16 kHz.
 2. Takes a 205-sample block (about 25.6 ms) from the loudest part.
 3. Runs Goertzel at 697, 770, 852, 941, 1209, 1336, 1477 and 1633 Hz.
 4. Compares the Goertzel values with the FFT bins.
